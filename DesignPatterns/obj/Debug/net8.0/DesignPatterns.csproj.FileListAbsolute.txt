@@ -1,0 +1,14 @@
+/Users/karstenbeck/Documents/Programming/C#/DesignPatterns/DesignPatterns/bin/Debug/net8.0/DesignPatterns
+/Users/karstenbeck/Documents/Programming/C#/DesignPatterns/DesignPatterns/bin/Debug/net8.0/DesignPatterns.deps.json
+/Users/karstenbeck/Documents/Programming/C#/DesignPatterns/DesignPatterns/bin/Debug/net8.0/DesignPatterns.runtimeconfig.json
+/Users/karstenbeck/Documents/Programming/C#/DesignPatterns/DesignPatterns/bin/Debug/net8.0/DesignPatterns.dll
+/Users/karstenbeck/Documents/Programming/C#/DesignPatterns/DesignPatterns/bin/Debug/net8.0/DesignPatterns.pdb
+/Users/karstenbeck/Documents/Programming/C#/DesignPatterns/DesignPatterns/obj/Debug/net8.0/DesignPatterns.GeneratedMSBuildEditorConfig.editorconfig
+/Users/karstenbeck/Documents/Programming/C#/DesignPatterns/DesignPatterns/obj/Debug/net8.0/DesignPatterns.AssemblyInfoInputs.cache
+/Users/karstenbeck/Documents/Programming/C#/DesignPatterns/DesignPatterns/obj/Debug/net8.0/DesignPatterns.AssemblyInfo.cs
+/Users/karstenbeck/Documents/Programming/C#/DesignPatterns/DesignPatterns/obj/Debug/net8.0/DesignPatterns.csproj.CoreCompileInputs.cache
+/Users/karstenbeck/Documents/Programming/C#/DesignPatterns/DesignPatterns/obj/Debug/net8.0/DesignPatterns.dll
+/Users/karstenbeck/Documents/Programming/C#/DesignPatterns/DesignPatterns/obj/Debug/net8.0/refint/DesignPatterns.dll
+/Users/karstenbeck/Documents/Programming/C#/DesignPatterns/DesignPatterns/obj/Debug/net8.0/DesignPatterns.pdb
+/Users/karstenbeck/Documents/Programming/C#/DesignPatterns/DesignPatterns/obj/Debug/net8.0/DesignPatterns.genruntimeconfig.cache
+/Users/karstenbeck/Documents/Programming/C#/DesignPatterns/DesignPatterns/obj/Debug/net8.0/ref/DesignPatterns.dll
